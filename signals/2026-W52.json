@@ -1,13 +1,476 @@
 {
-  "week": "2026-W52",
-  "label": "Week 52",
-  "top": "Southern Sweden’s electricity is the country’s most expensive this winter.",
-  "signals": [
-    {"area": "Economy", "place": "Skåne", "title": "Southern Sweden's electricity is the country's most expensive this winter", "good": false},
-    {"area": "Technology", "place": "Sweden", "title": "Sweden is in a data-breach wave, and the authorities expect worse", "good": false},
-    {"area": "Environment", "place": "World", "title": "Seven of the planet's 16 vital signs are at record extremes", "good": false},
-    {"area": "Technology", "place": "World", "title": "AI agents can now work on one task for a full day", "good": false},
-    {"area": "Economy", "place": "World", "title": "Solar became the biggest single source of the world's new energy", "good": true},
-    {"area": "Society", "place": "Europe", "title": "Spain extends equal, fully paid parental leave", "good": true}
-  ]
+ "week": "2026-W52",
+ "label": "Week 52",
+ "updated": "2026-12-21",
+ "signals": [
+  {
+   "id": "s-ai-agents",
+   "area": "Technology",
+   "place": "World",
+   "strength": 3,
+   "good": false,
+   "title": "AI agents can now work on one task for a full day",
+   "summary": "OpenAI released GPT-6.3 Astra with a mode that stays on a single task for up to a day, and assistants can now email suppliers and compare quotes on their own. Labs are tightening access to the most capable cyber and research models, and the financing of data centres is showing strain.",
+   "care": "Coordination and admin roles – disproportionately held by women – are the first to be automated, while hands-on care work is not. That is a risk and an argument for finally revaluing care work.",
+   "work": "Decide which repetitive workflows to hand to agents and which need human judgment and relationships; write that down before the tools decide for you.",
+   "sources": [
+    {
+     "title": "Top AI news, 6–13 December",
+     "url": "https://nolowiz.com/top-ai-news-of-the-week-december-6-december-13-2026/"
+    },
+    {
+     "title": "Weekly Technology Digest, 19 December",
+     "url": "https://newsletter.guruchahal.com/p/weekly-technology-digest-december-55a"
+    }
+   ]
+  },
+  {
+   "id": "s-ai-cyber-speed",
+   "area": "Technology",
+   "place": "World",
+   "strength": 3,
+   "good": false,
+   "title": "AI is speeding up cyber attacks faster than defences can adapt",
+   "summary": "On 18 December ENISA, the EU's CSIRTs Network and Europol jointly warned of rising incidents and exploits, and of AI being used to automate attacks, from finding vulnerabilities at scale to turning public information into working exploits. AWS saw attempts to exploit AI software rise about 800% between the first and third quarters of 2026, while the median time to first exploit fell from 19.5 hours in 2024 to 107 minutes. CrowdStrike recorded an 89% rise in activity by AI-enabled attackers and breakouts as fast as 27 seconds. The UK's NCSC expects AI to shrink the time from disclosure to exploitation further by 2027.",
+   "care": "Public services, small organisations and older people without IT help fall furthest behind as attacks speed up; the digital divide becomes a safety divide.",
+   "work": "Assume flaws are exploited within hours: automate patching, require two-step login everywhere and ask key suppliers how they defend with AI.",
+   "sources": [
+    {
+     "title": "ENISA, CSIRTs Network & Europol – Joint statement on increased cyber threat activity (18 Dec 2026)",
+     "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union"
+    },
+    {
+     "title": "ENISA Threat Landscape 2026",
+     "url": "https://digital-skills-jobs.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202026_Final.pdf"
+    },
+    {
+     "title": "UK NCSC – Impact of AI on cyber threat from now to 2027",
+     "url": "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027"
+    },
+    {
+     "title": "UK NCSC – Artificial intelligence and cyber intrusion: scenarios to 2028",
+     "url": "https://ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion"
+    },
+    {
+     "title": "CrowdStrike 2026 Global Threat Report",
+     "url": "https://ir.crowdstrike.com/news-releases/news-release-details/2026-crowdstrike-global-threat-report-ai-accelerates-adversaries/"
+    },
+    {
+     "title": "AWS threat report via Citizen Digital – AI-targeted attacks up 800% (secondary source)",
+     "url": "https://citizen.digital/article/ai-targeted-cyberattacks-surge-800-as-hackers-deploy-autonomous-agents-aws-report-n395360"
+    },
+    {
+     "title": "Anthropic – Disrupting the first reported AI-orchestrated cyber espionage campaign",
+     "url": "https://www.anthropic.com/news/disrupting-AI-espionage"
+    }
+   ]
+  },
+  {
+   "id": "s-russia-europe",
+   "area": "Geopolitics",
+   "place": "Europe",
+   "strength": 3,
+   "good": false,
+   "title": "Europe moves toward talks with Russia while fearing escalation",
+   "summary": "EU ambassadors agreed a 22nd sanctions package, while Europe, NATO and Ukraine signalled readiness for envoy-level talks with phased sanctions relief. At the same time some European officials reportedly fear a conventional Russian strike on NATO territory amid an expanding sabotage campaign (contested). The December EU summit failed to settle Ukraine's 2027 funding because of Spain's political crisis.",
+   "care": "Uncertain funding affects Ukrainian refugees – mostly women and children – living in Sweden and elsewhere; civil preparedness quietly relies on volunteers and households.",
+   "work": "Expect hybrid threats (sabotage, cyber, disinformation) to remain part of the operating environment for public and cultural organisations in 2027.",
+   "sources": [
+    {
+     "title": "Modern Diplomacy briefing, 7 December",
+     "url": "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-7-december"
+    },
+    {
+     "title": "Modern Diplomacy briefing, 14 December",
+     "url": "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-14-december"
+    },
+    {
+     "title": "Au79 Macro Research, 17 December (less established source)",
+     "url": "https://martyau79.substack.com/p/17dec2026-geopolitical-intelligence"
+    }
+   ]
+  },
+  {
+   "id": "s-climate-vitals",
+   "area": "Environment",
+   "place": "World",
+   "strength": 3,
+   "good": false,
+   "title": "Seven of the planet's 16 vital signs are at record extremes",
+   "summary": "The 2026 State of the Climate report in BioScience (Ripple et al., 14 December) finds seven of 16 climate indicators – including greenhouse gas levels, temperature, ocean heat and acidity – at records. The UN Human Development Report adds a Planetary Hazards Index showing poorer countries are more exposed, and attribution research links the current strong El Niño to warming.",
+   "care": "Exposure follows inequality: those with least resources face the most hazards, and after floods or heat waves the unpaid work of caring for the sick, children and elders rises sharply.",
+   "work": "Climate adaptation and resilience are becoming core budget lines for regions and funds alike – a growing field for cultural and social innovation.",
+   "sources": [
+    {
+     "title": "IEF – 2026 State of the Climate Report (BioScience)",
+     "url": "https://iefworld.org/2026climate_report"
+    },
+    {
+     "title": "UN climate reports – Human Development Report 2026",
+     "url": "https://www.un.org/en/climatechange/reports"
+    }
+   ]
+  },
+  {
+   "id": "s-se4-power",
+   "area": "Economy",
+   "place": "Skåne",
+   "strength": 3,
+   "good": false,
+   "title": "Southern Sweden's electricity is the country's most expensive this winter",
+   "summary": "December spot prices in SE4 (Malmö) are averaging roughly 2.4–2.5 kr/kWh before tax, higher than the rest of Sweden, with a day in early December averaging over 5 kr. The main driver is German 'Dunkelflaute' – windless, dark days that force Germany onto gas and lignite, and SE4 is pulled toward German prices through the interconnectors. Gas markets are also jittery because of the Gulf shipping conflict.",
+   "care": "Energy poverty lands first on single-income households, renters with electric heating, older people living alone and small family businesses. Decisions about heating, cooking and cutting back usually fall to whoever manages the household budget – most often women.",
+   "work": "Price energy into 2027 budgets and venue choices; hourly pricing makes the timing of events, workshops and production days a real cost lever.",
+   "sources": [
+    {
+     "title": "Elpriset just nu – Malmö (Nord Pool data)",
+     "url": "https://www.elprisetjustnu.se/i/malmo"
+    },
+    {
+     "title": "Elhandelsavtal – SE4 December average",
+     "url": "https://www.elhandelsavtal.se/se4-malmo"
+    },
+    {
+     "title": "Affärsvärlden – why prices spike",
+     "url": "https://www.affarsvarlden.se/artikel/darfor-skenar-elpriserna-till-krisnivaer"
+    },
+    {
+     "title": "Dagens PS – German prices spill over to SE4",
+     "url": "https://www.dagensps.se/privatekonomi/ar-det-tysklands-fel-att-elrakningen-svider/"
+    }
+   ]
+  },
+  {
+   "id": "s-breach-wave",
+   "area": "Technology",
+   "place": "Sweden",
+   "strength": 3,
+   "good": false,
+   "title": "Sweden is in a data-breach wave, and the authorities expect worse",
+   "summary": "In two weeks, 241 breaches involving leaked personal data were reported to IMY. Ekot found that reports caused by deliberate attacks rose from 15 in January to 351 in November. Recent victims include Bokus and Akademibokhandeln (2.1 million email addresses), Intersport, Volvo customers (personal identity numbers), Coop, Gekås, Gudrun Sjödén, Lyko and Thule. The National Cyber Security Centre points to old software and AI-assisted attackers, and warns that more disruptive attacks are plausible.",
+   "care": "Leaked personnummer, addresses and order histories fuel targeted scams that hit older people and the less digitally confident hardest – and can expose the address of someone who has deliberately kept it private, such as a person who has left a violent relationship.",
+   "work": "Check what customer and staff data your companies hold and where; require MFA everywhere, run a phishing drill, and know your 72-hour GDPR reporting duty.",
+   "sources": [
+    {
+     "title": "TV4 – over 200 breaches in two weeks",
+     "url": "https://www.tv4.se/artikel/O4c9PGSwL0L37MZcznGAQ/myndigheten-larmar-sannolikt-med-stoerre-angrepp"
+    },
+    {
+     "title": "NU.se – new attacks on large Swedish companies",
+     "url": "https://nu.se/nya-attacker-mot-stora-svenska-foretag-manga-uppgifter-stulna/"
+    },
+    {
+     "title": "NU.se – Bokus and Akademibokhandeln breach",
+     "url": "https://nu.se/nya-jatteintrang-hos-svenska-butikskedjor-miljontals-uppgifter-lackta/"
+    }
+   ]
+  },
+  {
+   "id": "s-hormuz",
+   "area": "Geopolitics",
+   "place": "World",
+   "strength": 3,
+   "good": false,
+   "title": "The Gulf shipping conflict grinds on, now hitting gas carriers",
+   "summary": "Attacks on tankers in and around the Strait of Hormuz continued in mid-December, with a Qatari LNG carrier reported struck and Iran claiming further mine strikes. Analysts describe traffic as far below pre-conflict levels, though oil markets now treat the strait as a chronic risk rather than a crisis, with Brent below $90.",
+   "care": "Energy and shipping shocks pass quickly into food and heating prices; people in the region, and families of seafarers, carry the direct danger.",
+   "work": "Build an energy-and-shipping scenario into 2027 plans: travel costs, supplier delays and price pass-through.",
+   "sources": [
+    {
+     "title": "Modern Diplomacy weekly briefing, 14 December",
+     "url": "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-14-december"
+    },
+    {
+     "title": "Modern Diplomacy weekly briefing, 7 December",
+     "url": "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-7-december"
+    }
+   ]
+  },
+  {
+   "id": "s-julie-cold",
+   "area": "Society",
+   "place": "Skåne",
+   "strength": 2,
+   "good": false,
+   "title": "A Malmö wine bar drops every hot dish to survive electricity costs",
+   "summary": "Julie vinbar in Malmö has taken all warm food off its menu so it can switch off the oven, fryer and rotisserie, according to Sydsvenskan. The owners say margins in restaurants are too thin to absorb current power prices. It is an early, visible sign of how small hospitality and culture venues adapt – or close – when energy stays expensive.",
+   "care": "Hospitality workforces skew young, female and migrant; when venues cut back, hours and shifts disappear first, and the 'third places' where people meet cheaply shrink.",
+   "work": "Cafés, venues and cultural spaces on thin margins share this exposure – ask about energy costs and resilience when you assess or advise them.",
+   "sources": [
+    {
+     "title": "Sydsvenskan via MSN – Bara kalla rätter på krog i Malmö",
+     "url": "https://www.msn.com/sv-se/nyheter/other/bara-kalla-r%C3%A4tter-p%C3%A5-krog-i-malm%C3%B6-slipper-ha-ugn/ar-AA2jdl4X"
+    },
+    {
+     "title": "Beloud – summary of the story",
+     "url": "https://www.beloud.com/news/151623358"
+    }
+   ]
+  },
+  {
+   "id": "s-care-economy",
+   "area": "Society",
+   "place": "World",
+   "strength": 2,
+   "good": false,
+   "title": "Baseline: counting unpaid care changes the whole picture",
+   "summary": "A reference point for the care lens. The World Inequality Report finds women work about 53 hours a week against men's 43 once unpaid domestic and care work is included; the ILO finds women do roughly three-quarters of unpaid care; the World Bank conservatively values women's care work at $11 trillion, about 9% of world GDP.",
+   "care": "This is the lens itself: every shock on this map – energy, rates, cuts, breaches, climate – adds hours to someone's unpaid workload.",
+   "work": "When you assess ventures or programmes, ask who does the invisible care work that makes them run.",
+   "sources": [
+    {
+     "title": "World Bank – Gender and jobs: unpaid care",
+     "url": "https://data360.worldbank.org/en/atlas/gender-and-jobs/"
+    },
+    {
+     "title": "Inclusion Geeks – summary of the World Inequality Report gender chapter",
+     "url": "https://www.inclusiongeeks.com/women-in-the-workplace-2025-meets-the-world-inequality-report-2026/"
+    }
+   ]
+  },
+  {
+   "id": "s-eu-politics",
+   "area": "Geopolitics",
+   "place": "Europe",
+   "strength": 2,
+   "good": false,
+   "title": "European politics fragment: AfD wins a state, Spain stalls the EU",
+   "summary": "The AfD won a German state election in December, and Spain's domestic crisis blocked decisions at the EU's December summit. Fragmented coalitions make EU decisions slower just as energy, defence and Ukraine require them.",
+   "care": "Watch how hard-right gains reshape gender-equality, reproductive-rights and integration policy – these are often early targets.",
+   "work": "EU programmes and funding calls may slip or be re-scoped; keep a plan B for anything that depends on new EU money.",
+   "sources": [
+    {
+     "title": "This Week in Geopolitics, 13 December",
+     "url": "https://geopoliticsexplained.substack.com/p/this-week-in-geopolitics-13th-december"
+    },
+    {
+     "title": "Modern Diplomacy briefing, 14 December",
+     "url": "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-14-december"
+    }
+   ]
+  },
+  {
+   "id": "s-fridge-hack",
+   "area": "Technology",
+   "place": "Skåne",
+   "strength": 2,
+   "good": false,
+   "title": "Hackers turned supermarket freezers to 50°C – including in Skåne",
+   "summary": "On 2 November attackers reached refrigeration controls supplied by an outside vendor and set freezers in ICA stores in Sjöbo, Tomelilla, Brösarp and Sankt Olof to heat, while Coop stores in central Sweden were also hit; the same wave struck retailers in about seven European countries. Large amounts of food were thrown away. Cyber attacks now reach physical, everyday infrastructure through small connected suppliers.",
+   "care": "Food security in small towns depends on one or two stores; the people who notice empty shelves and rearrange meals are mostly those doing the household's food work.",
+   "work": "Map your third-party and connected-device suppliers (booking, payment, building systems) – they are the weak doors.",
+   "sources": [
+    {
+     "title": "IBTimes – ICA freezers set to 50°C",
+     "url": "https://www.ibtimes.co.uk/hackers-remotely-set-swedish-supermarket-freezers-50c-devastating-overnight-cyberattack-ica-1829544"
+    },
+    {
+     "title": "Supply Chain Digital – attack on third-party control systems",
+     "url": "https://supplychaindigital.com/news/european-supermarket-freezers-targeted-by-major-cyber-attack"
+    }
+   ]
+  },
+  {
+   "id": "s-riksbank",
+   "area": "Economy",
+   "place": "Sweden",
+   "strength": 2,
+   "good": false,
+   "title": "Riksbank holds at 2% but signals higher rates and inflation in 2027",
+   "summary": "The policy rate stays at 2.0% from 23 December. The Riksbank forecasts CPI inflation of 3.4% in 2027, up from 0.8% this year, citing stronger activity, rising company costs and a weaker krona; most observers expect hikes next year. Minutes are published on 22 December.",
+   "care": "Higher rates plus energy costs squeeze single-income households and families with large mortgages first.",
+   "work": "Add inflation clauses to multi-year contracts and price 2027 offers with cost increases in mind.",
+   "sources": [
+    {
+     "title": "Riksbank – policy rate unchanged at 2%",
+     "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/policy-rate-unchanged-at-2-per-cent/"
+    },
+    {
+     "title": "Riksbanken – forecast table",
+     "url": "https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-2-procent/"
+    },
+    {
+     "title": "SVT – Riksbanken rör inte räntan",
+     "url": "https://www.svt.se/nyheter/ekonomi/riksbanken-ror-inte-rantan-r18w95"
+    }
+   ]
+  },
+  {
+   "id": "s-se-government",
+   "area": "Geopolitics",
+   "place": "Sweden",
+   "strength": 2,
+   "good": false,
+   "title": "Sweden's new government starts 2027 on a caretaker budget",
+   "summary": "A new government took office on 4 December. The 2027 state budget passed by the Riksdag is the caretaker version, built largely on 2026 spending levels with a few committee additions, so new policy will come in spring amendment budgets. With inflation forecast at 3.4%, flat budgets mean real-terms cuts for many public bodies until then (our inference).",
+   "care": "Welfare, schools and elderly care run on public budgets; when real budgets shrink, gaps tend to be filled by unpaid family care and stretched staff.",
+   "work": "Expect cautious public-sector spending in early 2027, including in regions, and watch the spring amendment budget for new priorities.",
+   "sources": [
+    {
+     "title": "Regeringen – Riksdagens beslut om statens budget för 2027",
+     "url": "https://www.regeringen.se/artiklar/2026/12/riksdagens-beslut-om-statens-budget-for-2027/"
+    },
+    {
+     "title": "Regeringen – budgetpropositionen för 2027 på fem minuter",
+     "url": "https://www.regeringen.se/artiklar/2026/11/budgetpropositionen-for-2027-pa-fem-minuter/"
+    }
+   ]
+  },
+  {
+   "id": "s-us-china",
+   "area": "Geopolitics",
+   "place": "World",
+   "strength": 2,
+   "good": false,
+   "title": "US–China trade truce holds, but the chip race splits supply chains",
+   "summary": "Trump says the US–China trade truce will outlast its 10 January deadline, while a scandal over diverted Nvidia chips shadows the G20 and Chinese tech firms move 2027 chip budgets to domestic suppliers.",
+   "care": "Electronics and AI tools may get pricier or patchier, widening gaps between organisations that can pay and those that can't.",
+   "work": "Avoid locking critical work into one AI or cloud vendor.",
+   "sources": [
+    {
+     "title": "Modern Diplomacy briefing, 14 December",
+     "url": "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-14-december"
+    },
+    {
+     "title": "Modern Diplomacy briefing, 7 December",
+     "url": "https://mdbriefing.substack.com/p/md-weekly-briefing-week-of-7-december"
+    }
+   ]
+  },
+  {
+   "id": "s-eu-env",
+   "area": "Environment",
+   "place": "Europe",
+   "strength": 1,
+   "good": false,
+   "title": "EU environment goals hold steady, but adaptation lags",
+   "summary": "The European Environment Agency's annual check (11 December) finds the overall trend toward 2030 goals stable, with no indicator worse than last year, but circular economy and climate adaptation need more effort. The revised ESRS reporting standards have entered into force.",
+   "care": "Adaptation is where care and climate meet: cooling for elders, flood-safe housing, healthy schools.",
+   "work": "Revised ESRS changes how partners and clients report on sustainability in 2027.",
+   "sources": [
+    {
+     "title": "European Commission – EEA assessment",
+     "url": "https://environment.ec.europa.eu/news/2030-environmental-goals-remain-work-progress-2026-12-11_en"
+    },
+    {
+     "title": "Uniqus – Sustainability & Climate Pulse, December",
+     "url": "https://uniqus.com/sustainability-climate-pulse-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "s-good-assemblies",
+   "area": "Geopolitics",
+   "place": "Europe",
+   "strength": 2,
+   "good": true,
+   "title": "Citizen assemblies are quietly spreading across Europe",
+   "summary": "Carnegie Europe calls the spread of citizen assemblies across many levels of government a quiet revolution in European democracy. Since 18 September a randomly selected EU Citizens' Panel has been deliberating on how to strengthen democracy in the EU. In Germany alone, 58 such panels were launched or completed in 2025.",
+   "care": "Assemblies chosen by lot bring in people who rarely get heard, including carers, young people and those outside party politics.",
+   "work": "Citizen assemblies and panels are a growing method for public bodies; there is demand for design and facilitation skills.",
+   "sources": [
+    {
+     "title": "Carnegie Europe – Europe's tide of citizen assemblies (Oct 2026)",
+     "url": "https://carnegieendowment.org/research/2026/10/europes-tide-of-citizen-assemblies-unsung-success-or-anticlimax"
+    },
+    {
+     "title": "Mehr Demokratie – Citizens' assemblies news",
+     "url": "https://www.mehr-demokratie.de/en/mehr-wissen/citizens-assemblies/news/"
+    },
+    {
+     "title": "Bürgerrat.de – 2025 review: citizens' assemblies remain popular",
+     "url": "https://www.buergerrat.de/en/news/2025-review-citizens-assemblies-remain-popular/"
+    }
+   ]
+  },
+  {
+   "id": "s-good-fr-adapt",
+   "area": "Environment",
+   "place": "Europe",
+   "strength": 2,
+   "good": true,
+   "title": "France passes a national climate adaptation law",
+   "summary": "On 4 December the National Assembly adopted, unchanged, the Senate's version of a law recognising a national climate adaptation policy, completing its passage through Parliament. It requires a national adaptation plan with a funding strategy and an assessment of investment needs, revised every five years with public opinions from bodies such as the High Council for Climate. It also sets a reference warming trajectory to at least 2100, which some local planning and risk plans must take into account. Several measures still need implementing decrees.",
+   "care": "Adaptation plans decide who is protected from heat and floods; care homes, schools and low-income neighbourhoods gain most when they are planned for first.",
+   "work": "Use France's reference warming trajectory when planning sites, insurance and supply chains for clients with French operations.",
+   "sources": [
+    {
+     "title": "Médiaterranée – Parliament definitively adopts a climate adaptation policy",
+     "url": "https://www.mediaterranee.com/0672026-le-parlement-adopte-definitivement-une-politique-dadaptation-au-climat.html"
+    }
+   ]
+  },
+  {
+   "id": "s-good-restore",
+   "area": "Environment",
+   "place": "World",
+   "strength": 2,
+   "good": true,
+   "title": "Nature is being restored at a record scale",
+   "summary": "A UN report published on 29 October found about 252 million hectares being restored across 149 countries, an area roughly the size of Kazakhstan and the largest restoration effort documented so far. It has created more than one million green jobs. The report also says the world is still moving too slowly to meet its 2030 targets.",
+   "care": "Restoration work often depends on local and Indigenous communities and on women's land stewardship; real benefits depend on them sharing in the income.",
+   "work": "Restoration is becoming an economy: look for partners, suppliers and impact investments in it.",
+   "sources": [
+    {
+     "title": "UNEP – Nature is making a comeback, but the world must move faster (29 Oct 2026)",
+     "url": "https://www.unep.org/en/news-and-stories/press-release/nature-making-comeback-world-must-move-faster-meet-restoration"
+    },
+    {
+     "title": "UNEP – UN report shows nature being restored at an unprecedented scale",
+     "url": "https://www.unep.org/en/news-and-stories/story/un-report-shows-nature-being-restored-unprecedented-scale"
+    }
+   ]
+  },
+  {
+   "id": "s-good-solar",
+   "area": "Economy",
+   "place": "World",
+   "strength": 2,
+   "good": true,
+   "title": "Solar became the biggest single source of the world's new energy",
+   "summary": "Year-end reviews of 2026 report that for the first time a modern renewable source, solar, supplied the largest share of the planet's new energy demand, about a quarter. About 150 countries also joined an agreement to speed up electrification.",
+   "care": "Cheap solar and batteries can bring down energy bills for households that need it most, if access is designed for renters and low-income homes and not just for owners.",
+   "work": "Revisit energy contracts and roof or site solar with storage; payback times keep falling.",
+   "sources": [
+    {
+     "title": "Knowable Magazine via The Wire – The year's top science stories 2026: environment and climate",
+     "url": "https://thewire.in/science/the-years-top-science-stories-2026-in-environment-and-climate"
+    }
+   ]
+  },
+  {
+   "id": "s-good-spain-care",
+   "area": "Society",
+   "place": "Europe",
+   "strength": 2,
+   "good": true,
+   "title": "Spain extends equal, fully paid parental leave and bereavement leave",
+   "summary": "On 24 November Spain's government approved fully paid parental leave of 20 weeks for each parent, up from 19, and 34 weeks for single-parent families. The leave cannot be transferred between parents, which is meant to share caring equally. Paid bereavement leave rises to 10 working days, with new time off to care for relatives in palliative care.",
+   "care": "Equal, non-transferable leave is one of the clearest ways to move care work from mothers to both parents; Spain is now among Europe's leaders.",
+   "work": "Benchmark your parental and bereavement policies against Spain's; it shapes what staff across Europe expect.",
+   "sources": [
+    {
+     "title": "Anadolu Agency – Spanish government extends parental and bereavement leave (24 Nov 2026)",
+     "url": "https://aa.com.tr/en/europe/spanish-government-extends-parental-bereavement-leave-just-days-before-election/4135944"
+    }
+   ]
+  },
+  {
+   "id": "s-good-amazon",
+   "area": "Environment",
+   "place": "World",
+   "strength": 1,
+   "good": true,
+   "title": "Amazon deforestation falls to its lowest level on record",
+   "summary": "Brazil's government announced that deforestation in the Amazon fell to its lowest level since records began in 1988, one of the stories in Euronews' 2026 roundup of positive environmental news.",
+   "care": "Forest protection works best where Indigenous land rights are enforced; their guardianship is a form of planetary care.",
+   "work": "Supply-chain deforestation checks are working; keep them in sourcing for soy, beef, wood and leather.",
+   "sources": [
+    {
+     "title": "Euronews – Positive environmental stories from 2026",
+     "url": "https://euronews.com/2026/10/23/carbon-sucking-fungi-and-forever-chemical-crackdowns-positive-environmental-stories-from-2"
+    }
+   ]
+  }
+ ]
 }

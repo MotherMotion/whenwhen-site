@@ -146,15 +146,19 @@ fetch('signals/latest.json', { cache: 'no-cache' })
     document.querySelectorAll('[data-signals="top"]').forEach(n => { n.textContent = data.top; });
     const grid = $('#signal-list');
     grid.textContent = '';
+    document.querySelectorAll('[data-signals="count"]').forEach(n => { if (data.count) n.textContent = data.count; });
     data.signals.forEach(s => {
-      const card = el('div', { class: 'signal' + (s.good ? ' good' : '') });
+      const card = el('a', { class: 'signal' + (s.good ? ' good' : ''), href: '/signals/' + (s.id ? '#' + s.id : '') });
       const meta = el('span', { class: 'meta' });
       meta.append(el('span', {}, (s.good ? 'Good news · ' : '') + s.area), el('span', {}, s.place));
-      card.append(meta, el('span', { class: 'title' }, s.title));
+      card.append(meta, el('span', { class: 'title' }, s.title), el('span', { class: 'more' }, 'Read more →'));
       grid.append(card);
     });
   })
   .catch(() => { /* keep the copy that is already in the page */ });
+
+// Open the email card when arriving with #email
+if (location.hash === '#email') openModal('email');
 
 // ---- Sign-up forms
 document.querySelectorAll('form.signup').forEach(form => {

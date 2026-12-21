@@ -18,5 +18,13 @@ The site for whenwhen.agency. Plain HTML, CSS and JavaScript, no build step. Clo
 - [x] Quote photo: images/walker.jpg (Charles Puaud, Unsplash)
 - [ ] Project images
 - [ ] Brevo form URL → `BREVO_FORM_URL` in `script.js`
-- [ ] "See the full map", "Past weeks" and "Read past issues" links
+- [x] Signals page at /signals/ (all signals, filters, week picker)
+- [ ] "Read past issues" link (monthly email archive)
 - [ ] Weekly Signals task writes `signals/latest.json`
+
+## Weekly signals
+
+Each Monday:
+1. Add `signals/YYYY-Www.json` (all signals of the week, same shape as `2026-W52.json`).
+2. Add the week at the **top** of `signals/weeks.json`.
+3. Replace `signals/latest.json` with the 6 front-page highlights (4 strongest risks + 2 good news).
