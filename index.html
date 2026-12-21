@@ -49,7 +49,7 @@
   <div class="hero-cells">
     <a href="#projects"><span class="small">Projects</span><span>7 system demonstrators</span></a>
     <a href="#services"><span class="small">Services</span><span>Foresight · Infrastructure · Design</span></a>
-    <div class="name-note"><span class="small">The name</span><span>“When! When!” — Pozzo in Beckett’s <i>Waiting for Godot</i></span></div>
+    <button type="button" class="name-note" data-open="name" aria-haspopup="dialog"><span class="small">The name</span><span>“When! When!” — Pozzo in Beckett’s <i>Waiting for Godot</i></span></button>
     <button type="button" data-open="email" aria-haspopup="dialog"><span class="small">Follow along</span><span style="text-decoration: underline">Monthly email</span></button>
   </div>
 </section>
@@ -127,6 +127,24 @@
       <p>So we work in dialogue – with organisations, investors, public bodies and communities – on purpose, economic structure, values, risk, trust and the limits of our resources.</p>
       <p>Our projects are system demonstrators: working prototypes that show another way is possible. Some will succeed and some will fail, and both teach us something.</p>
       <p>We bring foresight, infrastructure thinking and strategic design, always through a care lens: who does the caring, and who pays the cost.</p>
+    </div>
+    <div class="card-foot">
+      <a href="#projects" data-close>See the projects →</a>
+      <a href="#contact" class="solid" data-close>Work with us →</a>
+    </div>
+  </article>
+</div>
+
+<!-- The name card -->
+<div class="modal" id="modal-name" role="dialog" aria-modal="true" aria-labelledby="name-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <article class="card narrow">
+    <div class="card-head"><span>The name</span><button type="button" class="close-btn" data-close>Close ×</button></div>
+    <h3 id="name-title">WHEN! WHEN!</h3>
+    <div class="card-body">
+      <p>The name comes from Samuel Beckett’s <i>Waiting for Godot</i>. In the second act, Pozzo cries out “When! When!”, worn down by questions about time.</p>
+      <p>We chose it because people so often seem to be waiting for something, without always knowing what we are waiting for.</p>
+      <p style="font-weight:700">We don’t wait. We would rather act, and possibly fail.</p>
     </div>
     <div class="card-foot">
       <a href="#projects" data-close>See the projects →</a>
