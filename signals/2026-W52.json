@@ -1,0 +1,13 @@
+{
+  "week": "2026-W52",
+  "label": "Week 52",
+  "top": "Southern Sweden’s electricity is the country’s most expensive this winter.",
+  "signals": [
+    {"area": "Economy", "place": "Skåne", "title": "Southern Sweden's electricity is the country's most expensive this winter", "good": false},
+    {"area": "Technology", "place": "Sweden", "title": "Sweden is in a data-breach wave, and the authorities expect worse", "good": false},
+    {"area": "Environment", "place": "World", "title": "Seven of the planet's 16 vital signs are at record extremes", "good": false},
+    {"area": "Technology", "place": "World", "title": "AI agents can now work on one task for a full day", "good": false},
+    {"area": "Economy", "place": "World", "title": "Solar became the biggest single source of the world's new energy", "good": true},
+    {"area": "Society", "place": "Europe", "title": "Spain extends equal, fully paid parental leave", "good": true}
+  ]
+}

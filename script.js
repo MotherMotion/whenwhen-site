@@ -1,0 +1,156 @@
+// when!when! — projects, cards, signals and sign-up
+
+// ---- Projects: edit texts here. Add `image: 'images/xyz.jpg'` to show a picture in the card.
+const PROJECTS = [
+  { num: '01', name: 'COMMONS!COMMONS!', tag: 'Tool', year: '2026', place: 'Global', partners: '—',
+    desc: 'A strategic planning tool and software for risk management.',
+    long: 'A digital tool for companies, organisations and institutions to examine their systems, strategies and goals against global risks.',
+    web: 'https://commonscommons.com' },
+  { num: '02', name: 'PEACE Infrastructure', tag: 'Infrastructure', year: '2026', place: 'Global', partners: '—',
+    desc: 'Peace treated as structural infrastructure.',
+    long: 'A research and design project that treats peace as structural infrastructure, like roads or public health. It maps where the conditions for peace exist, and where they are missing, at the scale of the body, the institution and the city.' },
+  { num: '03', name: 'Refshaleøen', tag: 'Place', year: '2026', place: 'Copenhagen', partners: 'Cobe Architects',
+    desc: 'Systems transformation for a former shipyard district.',
+    long: 'Cobe leads a multidisciplinary team developing the structure plan for Refshaleøen, a former shipyard district in Copenhagen. when!when! supports the team with systems transformation.' },
+  { num: '04', name: 'Heterotopias', tag: 'Food', year: '2024–2025', place: 'Sweden', partners: '—',
+    desc: 'Prototyping food systems.',
+    long: 'A speculative design project that built an interactive prototype of the food systems of 2035, engaging both the public and city administrators.' },
+  { num: '05', name: 'A new school', tag: 'Education', year: '2023–2024', place: 'Tomelilla', partners: 'Tomelilla Municipality, DEAL',
+    desc: 'A school built on Doughnut Economics.',
+    long: 'A strategy for a 21st-century school built on holistic learning environments and Doughnut Economics, developed with Tomelilla Municipality and DEAL, the Doughnut Economics Action Lab.',
+    pdf: 'https://heyzine.com/flip-book/fa2af21668.html', web: 'https://doughnuteconomics.org/' },
+  { num: '06', name: 'Metacrisis course', tag: 'Learning', year: '2024', place: 'Malmö', partners: '—',
+    desc: 'A course for teenagers on the metacrisis.',
+    long: 'A course for teenagers on economic systems and how to apply them in everyday life, taught together with global experts.' },
+  { num: '07', name: 'Anon', tag: 'Culture', year: '2023', place: 'Malmö', partners: '—',
+    desc: 'A public cultural space about futures & life.',
+    long: 'An award-winning public cultural space about future cities, economy and what it means to be human, hosting dialogues on regenerative futures.',
+    pdf: 'https://heyzine.com/flip-book/bc65773e42.html#page/1' }
+];
+
+// ---- Newsletter: paste the Brevo form's "action" URL here once it exists.
+const BREVO_FORM_URL = '';
+
+const $ = (sel, root = document) => root.querySelector(sel);
+const el = (tag, attrs = {}, text) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (text != null) n.textContent = text;
+  return n;
+};
+
+// ---- Modals
+let lastFocus = null;
+function openModal(id) {
+  lastFocus = document.activeElement;
+  const m = document.getElementById('modal-' + id);
+  m.hidden = false;
+  document.body.classList.add('modal-open');
+  $('.close-btn', m).focus();
+}
+function closeModals() {
+  document.querySelectorAll('.modal').forEach(m => { m.hidden = true; });
+  document.body.classList.remove('modal-open');
+  if (lastFocus) lastFocus.focus();
+}
+document.addEventListener('click', e => {
+  const opener = e.target.closest('[data-open]');
+  if (opener) { openModal(opener.dataset.open); return; }
+  if (e.target.closest('[data-close]')) closeModals();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeModals();
+  const open = document.querySelector('.modal:not([hidden])');
+  if (open && open.id === 'modal-project') {
+    if (e.key === 'ArrowRight') showProject(current + 1);
+    if (e.key === 'ArrowLeft') showProject(current - 1);
+  }
+});
+
+// ---- Project list + card
+let current = 0;
+const list = $('#project-list');
+PROJECTS.forEach((p, i) => {
+  const b = el('button', { type: 'button', class: 'project-row', 'aria-haspopup': 'dialog' });
+  b.append(
+    el('span', { class: 'num' }, p.num),
+    el('span', { class: 'name' }, p.name),
+    el('span', { class: 'desc' }, p.desc),
+    el('span', { class: 'tag' }, p.tag),
+    el('span', { class: 'plus', 'aria-hidden': 'true' }, '+')
+  );
+  b.addEventListener('click', () => { showProject(i); openModal('project'); });
+  list.append(b);
+});
+
+function showProject(i) {
+  const n = PROJECTS.length;
+  current = (i + n) % n;
+  const p = PROJECTS[current];
+  $('#project-kicker').textContent = `Project ${p.num} / ${p.tag}`;
+  $('#project-title').textContent = p.name;
+  $('#project-desc').textContent = p.desc;
+  $('#project-long').textContent = p.long;
+  $('#project-year').textContent = p.year;
+  $('#project-partners').textContent = p.partners;
+  $('#project-place').textContent = p.place;
+  const img = $('#project-image');
+  img.textContent = '';
+  if (p.image) img.append(el('img', { src: p.image, alt: p.name }));
+  else img.textContent = '[Project image]';
+  const links = $('#project-links');
+  links.textContent = '';
+  if (p.pdf) links.append(linkOut(p.pdf, 'Read the PDF', '↓', ''));
+  if (p.web) links.append(linkOut(p.web, 'Visit website', '↗', 'web'));
+  links.hidden = !p.pdf && !p.web;
+}
+function linkOut(href, label, arrow, cls) {
+  const a = el('a', { href, target: '_blank', rel: 'noopener', class: cls }, label + ' ');
+  a.append(el('span', { 'aria-hidden': 'true' }, arrow));
+  return a;
+}
+$('#project-prev').addEventListener('click', () => showProject(current - 1));
+$('#project-next').addEventListener('click', () => showProject(current + 1));
+
+// ---- Signals: read signals/latest.json (written each Monday). The HTML already holds a copy.
+fetch('signals/latest.json', { cache: 'no-cache' })
+  .then(r => (r.ok ? r.json() : Promise.reject()))
+  .then(data => {
+    document.querySelectorAll('[data-signals="label"]').forEach(n => {
+      n.textContent = n.classList.contains('week-num') ? data.label.toUpperCase() : data.label;
+    });
+    document.querySelectorAll('[data-signals="top"]').forEach(n => { n.textContent = data.top; });
+    const grid = $('#signal-list');
+    grid.textContent = '';
+    data.signals.forEach(s => {
+      const card = el('div', { class: 'signal' + (s.good ? ' good' : '') });
+      const meta = el('span', { class: 'meta' });
+      meta.append(el('span', {}, (s.good ? 'Good news · ' : '') + s.area), el('span', {}, s.place));
+      card.append(meta, el('span', { class: 'title' }, s.title));
+      grid.append(card);
+    });
+  })
+  .catch(() => { /* keep the copy that is already in the page */ });
+
+// ---- Sign-up forms
+document.querySelectorAll('form.signup').forEach(form => {
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const note = $('.form-note', form);
+    const email = form.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { note.textContent = 'Please check the email address.'; return; }
+    if (!BREVO_FORM_URL) {
+      note.textContent = 'Sign-up opens soon. Until then, write to jenny@whenwhen.agency.';
+      return;
+    }
+    try {
+      const body = new FormData();
+      body.append('EMAIL', email);
+      await fetch(BREVO_FORM_URL, { method: 'POST', body, mode: 'no-cors' });
+      note.textContent = 'Thank you. Check your inbox to confirm.';
+      form.reset();
+    } catch {
+      note.textContent = 'Something went wrong. Please try again.';
+    }
+  });
+});
