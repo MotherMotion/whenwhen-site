@@ -15,7 +15,7 @@ The site for whenwhen.agency. Plain HTML, CSS and JavaScript, no build step. Clo
 ## Still to do
 
 - [ ] Heart image (artist's permission) → `images/heart.jpg`
-- [ ] Bench photo (check licence) → `images/bench.jpg`
+- [x] Quote photo: images/walker.jpg (Charles Puaud, Unsplash)
 - [ ] Project images
 - [ ] Brevo form URL → `BREVO_FORM_URL` in `script.js`
 - [ ] "See the full map", "Past weeks" and "Read past issues" links
