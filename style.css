@@ -153,7 +153,8 @@ button {
   transition: background 0.15s;
 }
 .hero-cells > *:last-child { border-right: 0; }
-.hero-cells > *:hover { background: var(--pink); color: var(--ink); }
+.hero-cells > a:hover, .hero-cells > button:hover { background: var(--pink); color: var(--ink); }
+.name-note i { font-style: normal; text-decoration: underline dotted; text-underline-offset: 3px; }
 
 /* Sections */
 .section { margin-top: 56px; border-top: 2px solid var(--ink); }
