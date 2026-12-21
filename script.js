@@ -38,6 +38,9 @@ const PROJECTS = [
 // ---- Newsletter: paste the Brevo form's "action" URL here once it exists.
 const BREVO_FORM_URL = '';
 
+// ---- Full Signals map (opens in a new tab)
+const SIGNALS_MAP_URL = 'https://claude.ai/artifact/81pMnL6w3YozLUG59yiJw4';
+
 const $ = (sel, root = document) => root.querySelector(sel);
 const el = (tag, attrs = {}, text) => {
   const n = document.createElement(tag);
@@ -146,9 +149,8 @@ fetch('signals/latest.json', { cache: 'no-cache' })
     document.querySelectorAll('[data-signals="top"]').forEach(n => { n.textContent = data.top; });
     const grid = $('#signal-list');
     grid.textContent = '';
-    document.querySelectorAll('[data-signals="count"]').forEach(n => { if (data.count) n.textContent = data.count; });
     data.signals.forEach(s => {
-      const card = el('a', { class: 'signal' + (s.good ? ' good' : ''), href: '/signals/' + (s.id ? '#' + s.id : '') });
+      const card = el('a', { class: 'signal' + (s.good ? ' good' : ''), href: SIGNALS_MAP_URL, target: '_blank', rel: 'noopener' });
       const meta = el('span', { class: 'meta' });
       meta.append(el('span', {}, (s.good ? 'Good news · ' : '') + s.area), el('span', {}, s.place));
       card.append(meta, el('span', { class: 'title' }, s.title), el('span', { class: 'more' }, 'Read more →'));
