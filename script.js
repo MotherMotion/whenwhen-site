@@ -103,7 +103,11 @@ function showProject(i) {
   const img = $('#project-image');
   img.textContent = '';
   img.classList.toggle('has-img', !!p.image);
-  if (p.image) img.append(el('img', { src: p.image, alt: p.imageAlt || p.name }));
+  if (p.image) {
+    const a = el('a', { href: p.image, target: '_blank', rel: 'noopener', title: 'Open full size' });
+    a.append(el('img', { src: p.image, alt: p.imageAlt || p.name }));
+    img.append(a);
+  }
   else img.textContent = '[Project image]';
   const links = $('#project-links');
   links.textContent = '';
