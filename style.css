@@ -53,6 +53,8 @@ button {
   gap: 16px;
   padding: 10px 0 14px;
   border-top: 2px solid var(--ink);
+  position: relative;
+  z-index: 2;
 }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .topbar .right { text-align: right; }
