@@ -5,7 +5,8 @@ const PROJECTS = [
   { num: '01', name: 'COMMONS!COMMONS!', tag: 'Tool', year: '2026', place: 'Global', partners: '—',
     desc: 'A strategic planning tool and software for risk management.',
     long: 'A digital tool for companies, organisations and institutions to examine their systems, strategies and goals against global risks.',
-    web: 'https://commonscommons.com' },
+    web: 'https://commonscommons.com',
+    image: 'images/commons-futures-cone.jpg', imageAlt: 'The futures cone: from now, through possible, plausible and probable futures, to a preferable future over 20 years' },
   { num: '02', name: 'PEACE Infrastructure', tag: 'Infrastructure', year: '2026', place: 'Global', partners: '—',
     desc: 'Peace treated as structural infrastructure.',
     long: 'A research and design project that treats peace as structural infrastructure, like roads or public health. It maps where the conditions for peace exist, and where they are missing, at the scale of the body, the institution and the city.' },
@@ -96,7 +97,8 @@ function showProject(i) {
   $('#project-place').textContent = p.place;
   const img = $('#project-image');
   img.textContent = '';
-  if (p.image) img.append(el('img', { src: p.image, alt: p.name }));
+  img.classList.toggle('has-img', !!p.image);
+  if (p.image) img.append(el('img', { src: p.image, alt: p.imageAlt || p.name }));
   else img.textContent = '[Project image]';
   const links = $('#project-links');
   links.textContent = '';
