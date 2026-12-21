@@ -46,6 +46,18 @@ const el = (tag, attrs = {}, text) => {
   return n;
 };
 
+// ---- Logo: size WHEN!WHEN! so it runs exactly edge to edge
+function fitLogo() {
+  const a = $('.logo'), span = a.firstElementChild;
+  if (!span) return;
+  a.style.fontSize = '100px';
+  const w = span.getBoundingClientRect().width;
+  if (w) a.style.fontSize = (100 * a.clientWidth / w) + 'px';
+}
+fitLogo();
+if (document.fonts) document.fonts.ready.then(fitLogo);
+window.addEventListener('resize', fitLogo);
+
 // ---- Modals
 let lastFocus = null;
 function openModal(id) {
