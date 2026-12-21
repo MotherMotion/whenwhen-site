@@ -29,7 +29,8 @@ const PROJECTS = [
   { num: '07', name: 'Anon', tag: 'Culture', year: '2023', place: 'Malmö', partners: '—',
     desc: 'A public cultural space about futures & life.',
     long: 'An award-winning public cultural space about future cities, economy and what it means to be human, hosting dialogues on regenerative futures.',
-    pdf: 'https://heyzine.com/flip-book/bc65773e42.html#page/1' }
+    pdf: 'https://heyzine.com/flip-book/bc65773e42.html#page/1',
+    image: 'images/anon.jpg', imageAlt: 'The Anon space in Malmö seen from the street in falling snow, with a cyclist and a pedestrian passing' }
 ];
 
 // ---- Newsletter: paste the Brevo form's "action" URL here once it exists.
