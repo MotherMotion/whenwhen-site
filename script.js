@@ -21,7 +21,7 @@ const PROJECTS = [
     image: 'images/heterotopias.jpg', imageAlt: 'Heterotopias: pockets of possibilities for urban food resilience' },
   { num: '05', name: 'A new school', tag: 'Education', year: '2023–2024', place: 'Tomelilla', partners: 'Tomelilla Municipality, DEAL',
     desc: 'A school built on Doughnut Economics.',
-    long: 'A strategy for a 21st-century school built on holistic learning environments and Doughnut Economics, developed with Tomelilla Municipality and DEAL, the Doughnut Economics Action Lab.',
+    long: 'A strategy for a 21st-century school built on holistic learning environments and Doughnut Economics, developed with Tomelilla Municipality and DEAL, the Doughnut Economics Action Lab. Winner of Tänk Om-priset 2025.',
     pdf: 'https://heyzine.com/flip-book/fa2af21668.html', web: 'https://doughnuteconomics.org/',
     image: 'images/new-school.jpg', imageAlt: 'Isometric drawing of the school as a system: greenhouse, rainwater, energy, waste, building materials, community and nature, each with a short explanation' },
   { num: '06', name: 'Metacrisis course', tag: 'Learning', year: '2024', place: 'Malmö', partners: '—',
