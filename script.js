@@ -184,3 +184,10 @@ document.querySelectorAll('form.signup').forEach(form => {
     }
   });
 });
+
+// Respect "reduce motion": keep the heart still for visitors who ask for less movement
+(function () {
+  var v = document.querySelector('.heart-video');
+  var mq = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (v && mq && mq.matches) { v.removeAttribute('autoplay'); v.pause(); }
+})();
