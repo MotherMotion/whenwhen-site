@@ -25,3 +25,7 @@ The site for whenwhen.agency. Plain HTML, CSS and JavaScript, no build step. Clo
 ## Weekly signals
 
 Each Monday, replace `signals/latest.json` with the 6 front-page highlights (4 strongest risks + 2 good news) and keep a dated copy (`YYYY-Www.json`). The full map is the Signals 2027 artifact, linked as `SIGNALS_MAP_URL` in `script.js`.
+
+## Signals 2027
+
+`signals/` holds the Signals 2027 map (`signals/index.html`). The Monday scan replaces `signals/data.json` and adds `signals/archive/YYYY-Www.json`. The six highlights on the homepage come from `signals/latest.json`.
