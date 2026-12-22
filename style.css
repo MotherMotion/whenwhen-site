@@ -181,7 +181,7 @@ button {
   transition: background 0.15s;
 }
 .project-row:last-child { border-bottom: 0; }
-.project-row:hover { background: var(--lime); }
+.project-row:hover { background: var(--stone); }
 .project-row .num { flex: 0 0 40px; }
 .project-row .name { flex: 1 1 320px; font-family: var(--display); font-size: 40px; line-height: 1.1; text-transform: none; }
 .project-row .desc { flex: 2 1 460px; text-align: right; }
