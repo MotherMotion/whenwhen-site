@@ -181,7 +181,7 @@ button {
   transition: background 0.15s;
 }
 .project-row:last-child { border-bottom: 0; }
-.project-row:hover { background: var(--stone); }
+.project-row:hover { background: var(--lime); }
 .project-row .num { flex: 0 0 40px; }
 .project-row .name { flex: 1 1 320px; font-family: var(--display); font-size: 40px; line-height: 1.1; text-transform: none; }
 .project-row .desc { flex: 2 1 460px; text-align: right; }
@@ -203,7 +203,7 @@ button {
   transition: background 0.15s;
 }
 .service:last-child { border-right: 0; }
-.service:hover { background: var(--lime); }
+.service:hover { background: var(--stone); }
 .service h3 { margin: 0; font-family: var(--display); font-size: 44px; line-height: 1; font-weight: 400; }
 .service p { margin: 0; }
 
