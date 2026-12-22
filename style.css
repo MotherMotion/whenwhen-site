@@ -260,8 +260,8 @@ button {
 }
 .signal { text-decoration: none; transition: background 0.15s; }
 .signal:hover { background: var(--lime); }
-.signal.good { background: var(--lime); }
-.signal.good:hover { background: var(--pink); }
+.signal.good { background: var(--pink); }
+.signal.good:hover { background: var(--lime); }
 .signal .more { margin-top: auto; font-size: 11px; }
 .h-link { text-decoration: none; }
 .h-link span { font-size: 0.5em; vertical-align: middle; }
