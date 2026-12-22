@@ -39,7 +39,7 @@ const PROJECTS = [
 const BREVO_FORM_URL = '';
 
 // ---- Full Signals map (opens in a new tab)
-const SIGNALS_MAP_URL = 'https://claude.ai/artifact/81pMnL6w3YozLUG59yiJw4';
+const SIGNALS_MAP_URL = '/signals';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const el = (tag, attrs = {}, text) => {
