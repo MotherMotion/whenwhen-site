@@ -80,22 +80,7 @@ document.addEventListener('click', e => {
   if (opener) { openModal(opener.dataset.open); return; }
   if (e.target.closest('[data-close]')) closeModals();
 });
-// ---- Image zoom: shows a project image large on the page itself
-const zoom = el('div', { class: 'zoom', hidden: '', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Image' });
-document.body.append(zoom);
-function openZoom(src, alt) {
-  zoom.textContent = '';
-  const big = el('img', { src, alt });
-  const x = el('button', { type: 'button', class: 'zoom-close', 'aria-label': 'Close' }, '×');
-  zoom.append(big, x);
-  zoom.hidden = false;
-  x.focus();
-}
-function closeZoom() { zoom.hidden = true; zoom.textContent = ''; const z = document.querySelector('.img-zoom'); if (z) z.focus(); }
-zoom.addEventListener('click', closeZoom);
-
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && !zoom.hidden) { closeZoom(); return; }
   if (e.key === 'Escape') closeModals();
   const open = document.querySelector('.modal:not([hidden])');
   if (open && open.id === 'modal-project') {
@@ -135,10 +120,7 @@ function showProject(i) {
   img.textContent = '';
   img.classList.toggle('has-img', !!p.image);
   if (p.image) {
-    const a = el('button', { type: 'button', class: 'img-zoom', title: 'Show larger', 'aria-label': 'Show image larger' });
-    a.append(el('img', { src: p.image, alt: p.imageAlt || p.name }));
-    a.addEventListener('click', () => openZoom(p.image, p.imageAlt || p.name));
-    img.append(a);
+    img.append(el('img', { src: p.image, alt: p.imageAlt || p.name }));
   }
   else img.textContent = '[Project image]';
   const links = $('#project-links');
